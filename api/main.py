@@ -3,6 +3,8 @@ import redis
 import uuid
 import os
 
+import utils.transport
+import utils.session
 app = FastAPI()
 
 REDIS_HOST = os.getenv("REDIS_HOST", "redis")
